@@ -35,11 +35,12 @@ There are several files contained in the download, but the one that you will use
 ## Required
 
 * `data=` A space-separated list of two-level dataset names.  
-  E.g., data=work.fred sdtm.george adam.charlie
+  E.g., `data=work.fred sdtm.george adam.charlie`
 
 OR
 
-* `library=` A library of datasets. <br>If specified, the data= parameter will be ignored.
+* `library=` A library of datasets.  
+  If specified, the `data=` parameter will be ignored.
 
 ## Optional
 
