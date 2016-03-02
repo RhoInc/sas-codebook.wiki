@@ -34,6 +34,8 @@ There are several files contained in the download, but the one that you will use
 
 ## Required
 
+EITHER
+
 * `data=` A space-separated list of two-level dataset names.  
   E.g., `data=work.fred sdtm.george adam.charlie`
 
@@ -41,6 +43,8 @@ OR
 
 * `library=` A library of datasets.  
   If specified, the `data=` parameter will be ignored.
+
+BUT NOT BOTH
 
 ## Optional
 
