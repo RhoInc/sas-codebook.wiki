@@ -29,44 +29,46 @@ There are several files contained in the download, but the one that you will use
 
 ## Required
 
-* data = A space-separated list of two-level dataset names. <br>E.g., data=work.fred sdtm.george adam.charlie
+* `data=` A space-separated list of two-level dataset names. <br>E.g., data=work.fred sdtm.george adam.charlie
 
 OR
 
-* library = A library of datasets. <br>If specified, the data= parameter will be ignored.
+* `library=` A library of datasets. <br>If specified, the data= parameter will be ignored.
 
 ## Optional
 
-* pdfpath = The folder in which to save the PDF report. <br>Default: the folder in which the dataset lives.
-* pdfprefix = A prefix to add to the PDF file name. <br>Default: no prefix.
-* dotlength = Length after which long text is replaced with 3 dots (...). <br>Default: 20.
-* maxfreqs = Maximum number of categories to show. <br>Default: 5.
-* minfreqs = Mininum number of categories needed to avoid frequencies for numeric variables. <br>Default: 2.
-* plotheight = Height of plots in inches. <br>Default: 1.0.
-* uniquepct = Uniqueness percent cutoff for showing frequencies. <br>Default: 90.
-* lowestpct = Lowest allowed percent for showing frequencies. <br>Default: 0.5.
-* catplot = Type of categorical plot: dot | hbar. <br>Default: dot.
-* debug = Set to 1 if you wish to retain work datasets. <br>Default: 0.
+* `pdfpath=` The folder in which to save the PDF report. <br>Default: the folder in which the dataset lives.
+* `pdfprefix=` A prefix to add to the PDF file name. <br>Default: no prefix.
+* `dotlength=` Length after which long text is replaced with 3 dots (...). <br>Default: 20.
+* `maxfreqs=` Maximum number of categories to show. <br>Default: 5.
+* `minfreqs=` Mininum number of categories needed to avoid frequencies for numeric variables. <br>Default: 2.
+* `plotheight=` Height of plots in inches. <br>Default: 1.0.
+* `uniquepct=` Uniqueness percent cutoff for showing frequencies. <br>Default: 90.
+* `lowestpct=` Lowest allowed percent for showing frequencies. <br>Default: 0.5.
+* `catplot=` Type of categorical plot: dot | hbar. <br>Default: dot.
+* `debug=` Set to 1 if you wish to retain work datasets. <br>Default: 0.
 
 ## Notes
 
-* You can specify the data= parameter or the library= parameter, but not both. 
+* You can specify the `data=` parameter or the `library=` parameter, but not both. 
 * Formats must be loaded prior to calling the macro.
 * Both the unformatted and formatted values will be presented in categorical summaries. E.g., <br>1 = MALE (22, 44%), 2 = FEMALE (28, 56%).
-* If you increase maxfreqs= you are likely to experience tick mark thinning on the y-axis. You can compensate by increasing plotheight=.
-* Both the uniquepct= and lowestpct= parameters are an attempt to prevent meaningless categorical summaries for variables which contain mostly unique values (e.g., subject number).
+* If you increase `maxfreqs=` you are likely to experience tick mark thinning on the y-axis. You can compensate by increasing `plotheight=`.
+* Both the `uniquepct=` and `lowestpct=` parameters are an attempt to prevent meaningless categorical summaries for variables which contain mostly unique values (e.g., subject number).
 
 ## Example Call #1
 
-<pre><code>*--- one codebook --;
+```
+*--- one codebook --;
 *--- saved in the adam library ---;
 *--- with default file name ---;
 
-%codebook(data=adam.adsl)</code></pre>
-
+%codebook(data=adam.adsl)
+```
 ## Example Call #2
 
-<pre><code>*--- one codebook per dataset in the sdtm library ---;
+```
+*--- one codebook per dataset in the sdtm library ---;
 *--- saved in a subfolder ---;
 *--- with (...) added after 15 characters ---;
 
@@ -74,4 +76,5 @@ OR
    (library=sdtm
    ,pdfpath=H:\mystudy\sdtm\codebooks
    ,dotlength=15
-   )</code></pre>
+   )
+```
