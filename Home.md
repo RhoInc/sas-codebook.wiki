@@ -16,8 +16,8 @@ Example continuous summary
 
 There are admittedly certain limitations to this style of codebook, primarily dealing with the categorical variables. 
 
-* The first limitation has to do with long text strings. There is simply not enough horizontal space in the graphic to display more than about 20 characters. Even at 20 characters the y-axis tick values in the horizontal bar charts take up about half of the graphic space. The sas-codebook deals with long text strings by truncating long text strings at 20 characters and placing three dots (...) at the end of the string to denote the truncation. <br>[Note: the value 20 is configurable.]
-* The second limitation has to do with categorical variables that have a large number of categories. Given the self-imposed restriction to summarize each variable in a 1" tall strip, there is simply not enough vertical space in the graphic to display more than 5 categories. The sas-codebook deals with the problem by displaying only the 5 most frequently occurring categories. <br>[Note: the value 5 is configurable.]
+* The first limitation has to do with long text strings. There is simply not enough horizontal space in the graphic to display more than about 20 characters. Even at 20 characters the y-axis tick values in the horizontal bar charts take up about half of the graphic space. The sas-codebook deals with long text strings by truncating them at 20 characters and placing three dots (...) at the end of the string. <br>Note: the value 20 is configurable.
+* The second limitation has to do with categorical variables that have a large number of categories. Given the self-imposed restriction to summarize each variable in a 1" tall strip, there is simply not enough vertical space in the graphic to display more than 5 categories. The sas-codebook deals with the problem by displaying only the 5 most frequently occurring categories. <br>Note: the value 5 is configurable.
 
 Given these limitations, you might want to think of the sas-codebook as a "getting to know you" sort of program. This is in contrast to more traditional codebooks which you might think of as "everything you ever wanted to know" sorts of programs. 
 
@@ -25,7 +25,7 @@ Which style of codebook is better? Well, that depends on what you're trying to u
 
 #Macro Parameters
 
-There are several files contained in the download, but the one that you will use to produce the codebook is codebook.sas. The parameters are as follows.
+There are several files contained in the download, but the one that you will use to produce the sas-codebook is codebook.sas. The parameters are as follows.
 
 ## Required
 
