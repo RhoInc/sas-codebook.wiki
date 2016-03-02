@@ -56,7 +56,7 @@ OR
   Default: 2.
 * `plotheight=` Height of plots in inches.  
   Default: 1.0.
-* `uniquepct=` Uniqueness percent cutoff for showing frequencies.  
+* `uniquepct=` Highest allowed percent of unique values for showing frequencies.  
   Default: 90.
 * `lowestpct=` Lowest allowed percent for showing frequencies.  
   Default: 0.5.
