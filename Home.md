@@ -4,7 +4,9 @@ A **codebook** is a report which provides information about the variables in a d
 
 The **sas-codebook** is slightly different than other codebooks you might have encountered. The two main differences are: 
 
-1. A graphic is produced for each variable: horizontal bar charts for categorical variables and hybrid histrogram/boxplots for continuous variables.
+1. A graphic is produced for each variable.
+  * Horizontal bar charts (or dot plots) for categorical variables. 
+  * Hybrid histrogram/boxplots for continuous variables.
 2. Each variable summary is confined to a 1" tall strip.  
 
 Example categorical summary
@@ -16,8 +18,11 @@ Example continuous summary
 
 There are admittedly certain limitations to this style of codebook, primarily dealing with the categorical variables. 
 
-* The first limitation has to do with long text strings. There is simply not enough horizontal space in the graphic to display more than about 20 characters. Even at 20 characters the y-axis tick values in the horizontal bar charts take up about half of the graphic space. The sas-codebook deals with long text strings by truncating them at 20 characters and placing three dots (...) at the end of the string. <br>Note: the value 20 is configurable.
-* The second limitation has to do with categorical variables that have a large number of categories. Given the self-imposed restriction to summarize each variable in a 1" tall strip, there is simply not enough vertical space in the graphic to display more than 5 categories. The sas-codebook deals with the problem by displaying only the 5 most frequently occurring categories. <br>Note: the value 5 is configurable.
+* The first limitation has to do with long text strings. There is simply not enough horizontal space in the graphic to display more than about 20 characters. Even at 20 characters the y-axis tick values in the horizontal bar charts take up about half of the graphic space. The sas-codebook deals with long text strings by truncating them at 20 characters and placing three dots (...) at the end of the string.  
+  Note: the value 20 is configurable.
+
+* The second limitation has to do with categorical variables that have a large number of categories. Given the self-imposed restriction to summarize each variable in a 1" tall strip, there is simply not enough vertical space in the graphic to display more than 5 categories. The sas-codebook deals with the problem by displaying only the 5 most frequently occurring categories.  
+  Note: the value 5 is configurable.
 
 Given these limitations, you might want to think of the sas-codebook as a "getting to know you" sort of program. This is in contrast to more traditional codebooks which you might think of as "everything you ever wanted to know" sorts of programs. 
 
@@ -29,7 +34,8 @@ There are several files contained in the download, but the one that you will use
 
 ## Required
 
-* `data=` A space-separated list of two-level dataset names. <br>E.g., data=work.fred sdtm.george adam.charlie
+* `data=` A space-separated list of two-level dataset names.  
+  E.g., data=work.fred sdtm.george adam.charlie
 
 OR
 
@@ -37,22 +43,33 @@ OR
 
 ## Optional
 
-* `pdfpath=` The folder in which to save the PDF report. <br>Default: the folder in which the dataset lives.
-* `pdfprefix=` A prefix to add to the PDF file name. <br>Default: no prefix.
-* `dotlength=` Length after which long text is replaced with 3 dots (...). <br>Default: 20.
-* `maxfreqs=` Maximum number of categories to show. <br>Default: 5.
-* `minfreqs=` Mininum number of categories needed to avoid frequencies for numeric variables. <br>Default: 2.
-* `plotheight=` Height of plots in inches. <br>Default: 1.0.
-* `uniquepct=` Uniqueness percent cutoff for showing frequencies. <br>Default: 90.
-* `lowestpct=` Lowest allowed percent for showing frequencies. <br>Default: 0.5.
-* `catplot=` Type of categorical plot: dot | hbar. <br>Default: dot.
-* `debug=` Set to 1 if you wish to retain work datasets. <br>Default: 0.
+* `pdfpath=` The folder in which to save the PDF report.  
+  Default: the folder in which the dataset lives.
+* `pdfprefix=` A prefix to add to the PDF file name.  
+  Default: no prefix.
+* `dotlength=` Length after which long text is replaced with 3 dots (...).  
+  Default: 20.
+* `maxfreqs=` Maximum number of categories to show.  
+  Default: 5.
+* `minfreqs=` Mininum number of categories needed to avoid frequencies for numeric variables.  
+  Default: 2.
+* `plotheight=` Height of plots in inches.  
+  Default: 1.0.
+* `uniquepct=` Uniqueness percent cutoff for showing frequencies.  
+  Default: 90.
+* `lowestpct=` Lowest allowed percent for showing frequencies.  
+  Default: 0.5.
+* `catplot=` Type of categorical plot: dot | hbar.  
+  Default: dot.
+* `debug=` Set to 1 if you wish to retain work datasets.  
+  Default: 0.
 
 ## Notes
 
 * You can specify the `data=` parameter or the `library=` parameter, but not both. 
 * Formats must be loaded prior to calling the macro.
-* Both the unformatted and formatted values will be presented in categorical summaries. E.g., <br>1 = MALE (22, 44%), 2 = FEMALE (28, 56%).
+* Both the unformatted and formatted values will be presented in categorical summaries. E.g.,  
+  1 = MALE (22, 44%), 2 = FEMALE (28, 56%).
 * If you increase `maxfreqs=` you are likely to experience tick mark thinning on the y-axis. You can compensate by increasing `plotheight=`.
 * Both the `uniquepct=` and `lowestpct=` parameters are an attempt to prevent meaningless categorical summaries for variables which contain mostly unique values (e.g., subject number).
 
@@ -61,7 +78,7 @@ OR
 ```
 *--- one codebook --;
 *--- saved in the adam library ---;
-*--- with default file name ---;
+*--- with file name adam.adsl.pdf ---;
 
 %codebook(data=adam.adsl)
 ```
