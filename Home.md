@@ -8,9 +8,9 @@ The **sas-codebook** is slightly different than other codebooks you might have e
 2. Each variable summary is confined to a 1" tall strip.  
 
 Example categorical summary
-![categorical](https://github.com/RhoInc/sas-codebook/blob/master/Categorical.PNG)
+![sas-codebook categorical example](https://github.com/RhoInc/sas-codebook/blob/master/Categorical.PNG)
 Example continuous summary
-![continuous](https://github.com/RhoInc/sas-codebook/blob/master/Continuous.PNG)
+![sas-codebook continuous example](https://github.com/RhoInc/sas-codebook/blob/master/Continuous.PNG)
 
 #Limitations
 
