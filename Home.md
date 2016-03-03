@@ -2,8 +2,8 @@ A **codebook** is a report which provides information about the variables in a d
 
 There are already many very good SAS<sup>&reg;</sup>-based codebook programs out in the world. So why create yet another codebook program? The short answer is, "**pictures!**"
 
-![sas-codebook continuous example](https://github.com/RhoInc/sas-codebook/blob/master/Continuous.PNG)
-![sas-codebook categorical example](https://github.com/RhoInc/sas-codebook/blob/master/Categorical.PNG)
+![sas-codebook continuous example](https://github.com/RhoInc/sas-codebook/blob/master/ImageFiles/Continuous.PNG)
+![sas-codebook categorical example](https://github.com/RhoInc/sas-codebook/blob/master/ImageFiles/Categorical.PNG)
 
 The repository sas-codebook actually contains SAS code for 3 different types of reports.
 
