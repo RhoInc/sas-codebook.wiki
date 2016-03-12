@@ -7,8 +7,8 @@ There are already many very good SAS<sup>&reg;</sup>-based codebook programs out
 
 The repository sas-codebook actually contains SAS code for 3 different types of reports:
 
-1. A codebook for [generic datasets](https://github.com/RhoInc/sas-codebook/wiki/1.-Generic-Datasets).
-2. A codebook for [vertical datasets](https://github.com/RhoInc/sas-codebook/wiki/2.-Vertical-Datasets).
-3. A codebook that produces [paneled graphics](https://github.com/RhoInc/sas-codebook/wiki/3.-Panels).
+1. A codebook for [generic datasets](https://github.com/RhoInc/sas-codebook/wiki/Generic-Datasets).
+2. A codebook for [vertical datasets](https://github.com/RhoInc/sas-codebook/wiki/Vertical-Datasets).
+3. A codebook that produces [paneled graphics](https://github.com/RhoInc/sas-codebook/wiki/Panels [Pre-production]).
 
 Check out the other wiki pages (links at right) for more details about each of these different types of reports.
