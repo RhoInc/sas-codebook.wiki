@@ -7,4 +7,4 @@
 
 [Vertical Datasets](Vertical Datasets)
 
-[Panels](Panels)
+[Panels - Beta!](Panels - Beta!)
