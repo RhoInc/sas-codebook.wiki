@@ -1,4 +1,4 @@
-# Status = Beta
+## Status = Beta
 
 This third variation, **codebook-panels**, is more of a data cleaning tool. This variation will produce a paneled graphic for every variable in the dataset, with one cell per level of a specified `panelby=` variable. A typical use case would be to specify study site (i.e., `siteid`) as the `panelby=` variable, allowing you to see inconsistencies across sites. For instance, site number 4 is entering height in centimeters while every other site is entering height in inches, that site's histogram will look a little different than every other sites' histogram. 
 
