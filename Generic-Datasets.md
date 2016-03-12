@@ -1,4 +1,5 @@
-The codebook for generic datasets (a.k.a., **codebook-generic**) is slightly different than other codebooks you might have encountered. The two main differences are: 
+The codebook for generic datasets (a.k.a., **codebook-generic**) is slightly different than other 
+codebooks you might have encountered. The two main differences are: 
 
 1. A graphic is produced for each variable.
   * Horizontal bar charts (or dot plots) for categorical variables. 
@@ -12,7 +13,8 @@ Example continuous summary
 
 # Macro Parameters
 
-There are several files contained in the download, but the one that you will use to produce the codebook-generic is codebook_generic.sas. The parameters are as follows.
+There are several files contained in the download, but the one that you will use to produce the 
+codebook-generic is codebook_generic.sas. The parameters are as follows.
 
 ## Required
 
@@ -80,19 +82,35 @@ BUT NOT BOTH
 * Formats must be loaded prior to calling the macro.
 * Both the unformatted and formatted values will be presented in categorical summaries. E.g.,  
   1 = MALE (22, 44%), 2 = FEMALE (28, 56%).
-* If you increase `maxfreqs=`, you are likely to experience tick mark thinning on the y-axis. You can compensate by increasing `plotheight=`.
-* Both the `uniquepct=` and `lowestpct=` parameters are an attempt to prevent meaningless categorical summaries for variables which contain mostly unique values (e.g., subject number).
+* If you increase `maxfreqs=`, you are likely to experience tick mark thinning on the y-axis. 
+You can compensate by increasing `plotheight=`.
+* Both the `uniquepct=` and `lowestpct=` parameters are an attempt to prevent meaningless categorical 
+summaries for variables which contain mostly unique values (e.g., subject number).
 
 # Limitations
 
-There are admittedly certain limitations to this style of codebook, primarily dealing with the categorical variables. Some limitations include the following: 
+There are admittedly certain limitations to this style of codebook, primarily dealing with the 
+categorical variables. Some limitations include the following: 
 
-* The first limitation has to do with long text strings. There is simply not enough horizontal space in the graphic to display more than about 20 characters. Even at 20 characters, the y-axis tick values in the horizontal bar charts take up about half of the graphic space. The codebook-generic deals with long text strings by truncating them at 20 characters and placing three dots (...) at the end of the string.  
+* The first limitation has to do with long text strings. There is simply not enough horizontal space 
+in the graphic to display more than about 20 characters. Even at 20 characters, the y-axis tick values 
+in the horizontal bar charts take up about half of the graphic space. The codebook-generic deals with 
+long text strings by truncating them at 20 characters and placing three dots (...) at the end of the 
+string.  
   Note: the value 20 is configurable.
 
-* The second limitation has to do with categorical variables that have a large number of categories. Given the self-imposed restriction to summarize each variable in a 1" tall strip, there is simply not enough vertical space in the graphic to display more than 5 categories. The codebook-generic deals with the problem by displaying only the 5 most frequently occurring categories.  
+* The second limitation has to do with categorical variables that have a large number of categories. 
+Given the self-imposed restriction to summarize each variable in a 1" tall strip, there is simply not 
+enough vertical space in the graphic to display more than 5 categories. The codebook-generic deals with 
+the problem by displaying only the 5 most frequently occurring categories.  
   Note: the value 5 is configurable.
 
-Given these limitations, you might want to think of the codebook-generic as a "getting to know you" sort of program. This is in contrast to more traditional codebooks which you might think of as "everything you ever wanted to know" sorts of programs. 
+Given these limitations, you might want to think of the codebook-generic as a "getting to know you" 
+sort of program. This is in contrast to more traditional codebooks which you might think of as 
+"everything you ever wanted to know" sorts of programs. 
 
-Which style of codebook is better? Well, that depends on what you're trying to use it for. If you've just had a pile of new data dumped in your lap and you just want to gain surface-level familiarity, then maybe the codebook-generic is for you. On the other hand, if you already have a surface-level familiarity and you need to know the answers to questions like "what are all of the possible values of COUNTRY in this dataset", then a more traditional codebook might be more appropriate.
+Which style of codebook is better? Well, that depends on what you're trying to use it for. If you've 
+just had a pile of new data dumped in your lap and you just want to gain surface-level familiarity, 
+then maybe the codebook-generic is for you. On the other hand, if you already have a surface-level 
+familiarity and you need to know the answers to questions like "what are all of the possible values 
+of COUNTRY in this dataset", then a more traditional codebook might be more appropriate.

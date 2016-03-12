@@ -1,10 +1,16 @@
-Some datasets store information about multiple parameters in a vertical orientation. One variable will be used to identify each parameter (e.g., PARAMCD or LBTESTCD) and another variable will be used to identify the result (e.g., AVAL or LBSTRESN). The codebook-generic is not the best tool for summarizing vertical datasets. Enter **codebook-vertical**. This is a spin-off of the original codebook-generic that summarizes vertical datasets one parameter at a time. 
+Some datasets store information about multiple parameters in a vertical orientation. 
+One variable will be used to identify each parameter (e.g., PARAMCD or LBTESTCD) and another variable 
+will be used to identify the result (e.g., AVAL or LBSTRESN). The codebook-generic is not the best 
+tool for summarizing vertical datasets. Enter **codebook-vertical**. This is a spin-off of the 
+original codebook-generic that summarizes vertical datasets one parameter at a time. 
 
 # Parameters
 
-There are several files contained in the download, but the one that you will use to produce the codebook-vertical is codebook_vertical.sas. 
+There are several files contained in the download, but the one that you will use to produce the 
+codebook-vertical is codebook_vertical.sas. 
 
-The required parameters are slightly different than in codebook-generic, but all optional parameters are identical.
+The required parameters are slightly different than in codebook-generic, but all optional parameters 
+are identical.
 
 ## Required
 
@@ -45,8 +51,10 @@ The required parameters are slightly different than in codebook-generic, but all
 * Formats must be loaded prior to calling the macro.
 * Both the unformatted and formatted values will be presented in categorical summaries. E.g.,  
   1 = MALE (22, 44%), 2 = FEMALE (28, 56%).
-* If you increase `maxfreqs=`, you are likely to experience tick mark thinning on the y-axis. You can compensate by increasing `plotheight=`.
-* Both the `uniquepct=` and `lowestpct=` parameters are an attempt to prevent meaningless categorical summaries for variables which contain mostly unique values (e.g., subject number).
+* If you increase `maxfreqs=`, you are likely to experience tick mark thinning on the y-axis. You can 
+compensate by increasing `plotheight=`.
+* Both the `uniquepct=` and `lowestpct=` parameters are an attempt to prevent meaningless categorical 
+summaries for variables which contain mostly unique values (e.g., subject number).
 
 ## Example Call #1
 
