@@ -1,5 +1,7 @@
 [**Home**](Home)
 
+[Examples](Examples)
+
 <br>
 **Report Types**
 
