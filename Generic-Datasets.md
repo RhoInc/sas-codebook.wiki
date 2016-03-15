@@ -76,6 +76,10 @@ BUT NOT BOTH
    )
 ```
 
+## A Complete Example
+
+An example use of the [generic codebook](Generic Example).
+
 ## Notes
 
 * You can specify the `data=` parameter or the `library=` parameter, but not both. 
