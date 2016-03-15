@@ -1,17 +1,17 @@
-This example utilizes the SASHELP.CARS dataset.
+This example utilizes a local copy of the SASHELP.CARS dataset.
 
-![sashelp.cars dataset](https://github.com/RhoInc/sas-codebook/blob/master/ImageFiles/sashelp.cars.png)
+![sashelp.cars dataset](https://github.com/RhoInc/sas-codebook/blob/master/ImageFiles/examples.cars.png)
 
-Because there are several macros involved in the download, you will want to specify where you saved the macros using SASAUTOS (`&macpath`), as well as a location in which to save the PDF report (`&pdfpath`).
+Because there are several macros involved in the download, you will want to specify where you saved the macros using SASAUTOS (`&macpath`).
 
 ```
 *--------------------------------------------------------------------------------;
-*---------- tell SAS where macros live ----------;
+*---------- tell SAS where the macros live ----------;
 *--------------------------------------------------------------------------------;
 
-%let macpath = H:\GitHub\sas-codebook\Macros;
+%let macpath = H:\GitHub\sas-codebook;
 
-options sasautos=("&macpath" sasautos);
+options sasautos=("&macpath\Macros" sasautos);
 
 
 
@@ -19,15 +19,12 @@ options sasautos=("&macpath" sasautos);
 *---------- call the macro ----------;
 *--------------------------------------------------------------------------------;
 
-%let pdfpath = H:\GraphicsGroup\Repository\dev\projects\165\gists;
+libname examples "H:\GitHub\sas-codebook\ExampleFiles";
 
-%codebook_generic
-   (data=sashelp.cars
-   ,pdfpath=&pdfpath
-   );
+%codebook_generic(data=examples.cars)
 ```
 
 The final result is the following PDF file.
 
-![sashelp.cars.pdf page 1](https://github.com/RhoInc/sas-codebook/blob/master/ImageFiles/sashelp.cars.pdf.1.png)
-![sashelp.cars.pdf page 2](https://github.com/RhoInc/sas-codebook/blob/master/ImageFiles/sashelp.cars.pdf.2.png)
+![sashelp.cars.pdf page 1](https://github.com/RhoInc/sas-codebook/blob/master/ImageFiles/examples.cars.pdf.1.png)
+![sashelp.cars.pdf page 2](https://github.com/RhoInc/sas-codebook/blob/master/ImageFiles/examples.cars.pdf.2.png)
