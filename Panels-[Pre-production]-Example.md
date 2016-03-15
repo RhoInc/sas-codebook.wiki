@@ -1,9 +1,8 @@
-This example utilizes a local copy of the SASHELP.CARS dataset.
+This example is based on sas-codebook\ExampleFiles\test_panels.sas. It utilizes a local copy of the SASHELP.CARS dataset.
 
 ![sashelp.cars dataset](https://github.com/RhoInc/sas-codebook/blob/master/ImageFiles/examples.cars.png)
 
-In sas-codebook\ExampleFiles\test_panels.sas, edit the `&zippath` macro variable to point to the location in which you extracted the sas-codebook zip file. 
-This location is used in both the SASAUTOS and LIBNAME definitions. 
+In the SAS program, edit the `&zippath` macro variable to point to the location in which you extracted the sas-codebook zip file. This location is used in both the SASAUTOS and LIBNAME definitions. 
 
 ```
 *---------- tell SAS where you put everything ----------;
