@@ -16,7 +16,7 @@ libname examples "&zippath\ExampleFiles";
 %codebook_generic(data=examples.cars)
 ```
 
-The final result is the following PDF file.
+The first page of the resulting PDF report is pictured below. The full PDF file is available [here](https://github.com/RhoInc/sas-codebook/blob/master/ImageFiles/examples.cars.pg1.png).
 
-![sashelp.cars.pdf page 1](https://github.com/RhoInc/sas-codebook/blob/master/ImageFiles/examples.cars.pg1.png)
-![sashelp.cars.pdf page 2](https://github.com/RhoInc/sas-codebook/blob/master/ImageFiles/examples.cars.pg2.png)
+![examples.cars.pdf page 1](https://github.com/RhoInc/sas-codebook/blob/master/ImageFiles/examples.cars.pg1.png)
+
