@@ -78,3 +78,8 @@ summaries for variables which contain mostly unique values (e.g., subject number
    ,var=lbstresn lbstresu lbstresc lbstnrlo lbstnrhi lbdy 
    )
 ```
+
+## A Complete Example
+
+An example use of the [vertical codebook](Vertical Example).
+
