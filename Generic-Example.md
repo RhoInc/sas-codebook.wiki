@@ -26,5 +26,5 @@ libname examples "H:\GitHub\sas-codebook\ExampleFiles";
 
 The final result is the following PDF file.
 
-![sashelp.cars.pdf page 1](https://github.com/RhoInc/sas-codebook/blob/master/ImageFiles/examples.cars.pdf.1.png)
-![sashelp.cars.pdf page 2](https://github.com/RhoInc/sas-codebook/blob/master/ImageFiles/examples.cars.pdf.2.png)
+![sashelp.cars.pdf page 1](https://github.com/RhoInc/sas-codebook/blob/master/ImageFiles/examples.cars.pg1.png)
+![sashelp.cars.pdf page 2](https://github.com/RhoInc/sas-codebook/blob/master/ImageFiles/examples.cars.pg2.png)
