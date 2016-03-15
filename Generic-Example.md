@@ -18,5 +18,5 @@ libname examples "&zippath\ExampleFiles";
 
 The first page of the resulting PDF report is pictured below. The full PDF file is available [here](https://github.com/RhoInc/sas-codebook/blob/master/ImageFiles/examples.cars.pg1.png).
 
-![examples.cars.pdf page 1](https://github.com/RhoInc/sas-codebook/blob/master/ImageFiles/examples.cars.pg1.png)
+![examples.cars.pdf page 1](https://github.com/RhoInc/sas-codebook/blob/master/ExampleFiles/examples.cars.pdf)
 
