@@ -1,4 +1,4 @@
-As part of the sas-codebook download there is a folder of ExampleFiles. Each of the SAS files contained in the ExampleFiles folder corresponds to one of the following.
+As part of the sas-codebook download there is a folder of ExampleFiles. Each of the SAS programs contained in the ExampleFiles folder corresponds to one of the following.
 
 - An example use of the [generic codebook](Generic Example).
 
