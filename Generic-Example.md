@@ -2,7 +2,7 @@ This example utilizes the SASHELP.CARS dataset.
 
 ![sashelp.cars dataset](https://github.com/RhoInc/sas-codebook/blob/master/ImageFiles/sashelp.cars.png)
 
-You will need to specify two paths in your SASAUTOS list (`&macpath1` and `&macpath2`), as well as a location in which to save the PDF report (`&pdfpath`).
+You will need to specify two paths in your SASAUTOS list (`&macpath` and `&macpath\HelperMacros`), as well as a location in which to save the PDF report (`&pdfpath`).
 
 ```
 *--------------------------------------------------------------------------------;
@@ -10,9 +10,8 @@ You will need to specify two paths in your SASAUTOS list (`&macpath1` and `&macp
 *--------------------------------------------------------------------------------;
 
 %let macpath1 = H:\GitHub\sas-codebook;
-%let macpath2 = H:\GitHub\sas-codebook\HelperMacros;
 
-options sasautos=("&macpath1" "&macpath2" sasautos);
+options sasautos=("&macpath" "&macpath\HelperMacros" sasautos);
 
 
 
