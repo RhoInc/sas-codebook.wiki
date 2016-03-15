@@ -2,7 +2,8 @@ This example utilizes a local copy of the SASHELP.CARS dataset.
 
 ![sashelp.cars dataset](https://github.com/RhoInc/sas-codebook/blob/master/ImageFiles/examples.cars.png)
 
-Because there are several macros involved in the download, you will want to specify where you saved the macros using SASAUTOS (`&macpath`).
+Edit the `&zippath` macro variable to point to the location in which you extracted the sas-codebook zip file. 
+This location is used in both the SASAUTOS and LIBNAME definitions. 
 
 ```
 *---------- tell SAS where you put everything ----------;
@@ -13,9 +14,13 @@ libname examples "&zippath\ExampleFiles";
 
 *---------- run the macro on the local copy of the CARS dataset ----------;
 
-%codebook_generic(data=examples.cars)
+%codebook_vertical
+   (data=examples.cars
+   ,by=make
+   ,var=drivetrain msrp horsepower mpg_city length
+   )
 ```
 
-The first page of the resulting PDF report is pictured below. The full PDF file is available [here](https://github.com/RhoInc/sas-codebook/blob/master/ExampleFiles/examples.cars.pdf).
+The first page of the resulting PDF report is pictured below. The full PDF file is available [here](https://github.com/RhoInc/sas-codebook/blob/master/ExampleFiles/examples.cars_vert.pdf).
 
-![examples.cars.pdf page 1](https://github.com/RhoInc/sas-codebook/blob/master/ImageFiles/examples.cars.pg1.png)
+![examples.cars.pdf page 1](https://github.com/RhoInc/sas-codebook/blob/master/ImageFiles/examples.cars_vert.pg1.png)
