@@ -2,16 +2,16 @@ This example utilizes the SASHELP.CARS dataset.
 
 ![sashelp.cars dataset](https://github.com/RhoInc/sas-codebook/blob/master/ImageFiles/sashelp.cars.png)
 
-You will need to specify two paths in your SASAUTOS list (`&macpath` and `&macpath\HelperMacros`), as well as a location in which to save the PDF report (`&pdfpath`).
+Because there are several macros involved in the download, you will want to specify where you saved the macros using SASAUTOS (`&macpath`), as well as a location in which to save the PDF report (`&pdfpath`).
 
 ```
 *--------------------------------------------------------------------------------;
 *---------- tell SAS where macros live ----------;
 *--------------------------------------------------------------------------------;
 
-%let macpath1 = H:\GitHub\sas-codebook;
+%let macpath = H:\GitHub\sas-codebook\Macros;
 
-options sasautos=("&macpath" "&macpath\HelperMacros" sasautos);
+options sasautos=("&macpath" sasautos);
 
 
 
