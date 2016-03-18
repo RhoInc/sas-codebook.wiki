@@ -1,4 +1,5 @@
-This example is based on sas-codebook\ExampleFiles\test_vertical.sas. It utilizes a local copy of the SASHELP.CARS dataset.
+This example is based on sas-codebook\ExampleFiles\test_vertical.sas.  
+It utilizes the dataset sas-codebook\ExampleFiles\cars.sas7bdat.
 
 ![sashelp.cars dataset](https://github.com/RhoInc/sas-codebook/blob/master/ImageFiles/examples.cars.png)
 
