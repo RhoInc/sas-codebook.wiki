@@ -50,7 +50,11 @@ BUT NOT BOTH
   Default: 0.5.
 * `catplot=` Type of categorical plot: dot | hbar.  
   Default: dot.
-* `debug=` Set to 1 if you wish to retain work datasets.  
+* `appendix=` Include appendix of all categorical values: yes | no.  
+  Default: no
+* `maxappx=` Maximum number of unique values a variable can have and still be allowed to show up in the appendix.  
+  Default: 20
+* `debug=` Set to 1 if you wish to retain work datasets: 0 | 1.  
   Default: 0.
 
 ## Example Call #1
