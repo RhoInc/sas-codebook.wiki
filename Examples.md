@@ -1,4 +1,4 @@
-As part of the sas-codebook download there is a folder of ExampleFiles. Each of the SAS programs contained in the ExampleFiles folder corresponds to one of the following.
+This work is inspired by an [R Codebook](http://graphics.rhoworld.com/pubs/SCT2007_Calatroni.pdf) implementation by Agustin Calatroni. As part of the sas-codebook download there is a folder of ExampleFiles. Each of the SAS programs contained in the ExampleFiles folder corresponds to one of the following.
 
 - An example use of the [generic codebook](Generic Example).
 
