@@ -9,4 +9,4 @@
 
 [Vertical Datasets](https://github.com/RhoInc/sas-codebook/wiki/Vertical-Datasets)
 
-[Panels [Pre-production]](Panels [Pre-production])
+[Panels [Pre-production]](https://github.com/RhoInc/sas-codebook/wiki/Panels-%5BPre-production%5D)
