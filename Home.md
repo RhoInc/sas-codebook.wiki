@@ -13,6 +13,6 @@ The repository sas-codebook actually contains SAS code for 3 different types of 
 
 1. A codebook for [generic datasets](https://github.com/RhoInc/sas-codebook/wiki/Generic-Datasets).
 2. A codebook for [vertical datasets](https://github.com/RhoInc/sas-codebook/wiki/Vertical-Datasets).
-3. A codebook that produces [paneled graphics](https://github.com/RhoInc/sas-codebook/wiki/Panels [Pre-production]).
+3. A codebook that produces [paneled graphics](hhttps://github.com/RhoInc/sas-codebook/wiki/Panels-%5BPre-production%5D).
 
 Check out the other wiki pages (links at right) for more details about each of these different types of reports.
