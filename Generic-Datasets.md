@@ -82,7 +82,7 @@ BUT NOT BOTH
 
 ## A Complete Example
 
-An example use of the [generic codebook](Generic Example).
+An example use of the [generic codebook](https://github.com/RhoInc/sas-codebook/wiki/Generic-Example).
 
 ## Notes
 
