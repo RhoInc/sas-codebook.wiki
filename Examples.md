@@ -4,4 +4,4 @@ This work is inspired by an [R Codebook](http://graphics.rhoworld.com/pubs/SCT20
 
 - An example use of the [vertical codebook](https://github.com/RhoInc/sas-codebook/wiki/Vertical-Example).
 
-- An example use of the [panels [pre-production] codebook](Panels [Pre-production] Example).
+- An example use of the [panels [pre-production] codebook](https://github.com/RhoInc/sas-codebook/wiki/Panels-%5BPre-production%5D-Example).
