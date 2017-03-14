@@ -81,5 +81,5 @@ summaries for variables which contain mostly unique values (e.g., subject number
 
 ## A Complete Example
 
-An example use of the [vertical codebook](Vertical Example).
+An example use of the [vertical codebook](https://github.com/RhoInc/sas-codebook/wiki/Vertical-Example).
 
