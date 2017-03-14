@@ -89,4 +89,4 @@ summaries for variables which contain mostly unique values (e.g., subject number
 
 ## A Complete Example
 
-An example use of the [panels [pre-production] codebook](Panels [Pre-production] Example).
+An example use of the [panels [pre-production] codebook](https://github.com/RhoInc/sas-codebook/wiki/Panels-%5BPre-production%5D-Example).
