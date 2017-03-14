@@ -5,7 +5,7 @@
 <br>
 **Report Types**
 
-[Generic Datasets](Generic Datasets)
+[Generic Datasets](https://github.com/RhoInc/sas-codebook/wiki/Generic-Datasets)
 
 [Vertical Datasets](Vertical Datasets)
 
