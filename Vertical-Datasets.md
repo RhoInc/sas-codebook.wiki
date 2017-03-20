@@ -4,6 +4,10 @@ will be used to identify the result (e.g., AVAL or LBSTRESN). The codebook-gener
 tool for summarizing vertical datasets. Enter **codebook-vertical**. This is a spin-off of the 
 original codebook-generic that summarizes vertical datasets one parameter at a time. 
 
+# !!! SAS<sup>&reg;</sup> Bug !!!
+
+As of SAS version 9.4M3, there is a bug in ODS LAYOUT. When the list of variables specified in the `var=` parameter gets long enough to produce multiple pages of output within a `by=` level, SAS crashes spectacularly. If you have more than 7-8 variables that you want to put in your `var=` list, the hack-around is to make multiple macro calls, each with a subset of the list of variables that you're interested in. You have been forewarned!!!
+
 # Parameters
 
 There are several files contained in the download, but the one that you will use to produce the 
