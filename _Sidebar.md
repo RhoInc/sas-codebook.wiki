@@ -3,7 +3,7 @@
 [Examples](Examples)
 
 <br>
-**Report Types**
+Report Types
 
 [Generic Datasets](https://github.com/RhoInc/sas-codebook/wiki/Generic-Datasets)
 
