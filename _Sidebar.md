@@ -4,8 +4,8 @@
 
 **Report Types**
 
-[Generic Datasets](https://github.com/RhoInc/sas-codebook/wiki/Generic-Datasets)
+[Generic Datasets](Generic-Datasets)
 
-[Vertical Datasets](https://github.com/RhoInc/sas-codebook/wiki/Vertical-Datasets)
+[Vertical Datasets](Vertical-Datasets)
 
-[Panels [Pre-production]](https://github.com/RhoInc/sas-codebook/wiki/Panels-%5BPre-production%5D)
+[Panels [Pre-production]](Panels-%5BPre-production%5D)
