@@ -2,8 +2,8 @@ The codebook for generic datasets (a.k.a., **codebook-generic**) is slightly dif
 codebooks you might have encountered. The two main differences are: 
 
 1. A graphic is produced for each variable.
-  * Horizontal bar charts (or dot plots) for categorical variables. 
-  * Hybrid histogram/boxplots for continuous variables.
+   1. Horizontal bar charts (or dot plots) for categorical variables. 
+   1. Hybrid histogram/boxplots for continuous variables.
 2. Each variable summary is confined to a 1" tall strip.  
 
 Example categorical summary
